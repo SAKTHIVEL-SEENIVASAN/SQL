@@ -1,3 +1,4 @@
 @echo off
-cd /d C:\Users\SAKTHIVEL\code\SQL
+cd /d D:\code\SQL
 python -m notebook
+pause
